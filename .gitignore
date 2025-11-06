@@ -1,0 +1,66 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+*.tmp
+*.temp
+.tmp/
+.temp/
+
+# Backup files
+*.bak
+*.backup
+*_backup.*
+*_old.*
+
+# Node (if you decide to add any npm packages later)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Python (if you add any Python scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+.env
+
+# Build directories
+dist/
+build/
+out/
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Custom
+test.html
+draft*
+todo.txt
+notes.txt
