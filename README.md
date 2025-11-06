@@ -1,3 +1,10 @@
+## Is three a lot? Pi, no. e, Maybe.
+<img width="1323" height="852" alt="image" src="https://github.com/user-attachments/assets/9addaf33-c550-4102-86e1-7d771e35852d" />
+
+<img width="482" height="592" alt="image" src="https://github.com/user-attachments/assets/31f7acda-8d9f-4bcb-99a5-5c4c9a487744" />
+
+The flow of pi. 
+
 # Pi Visualization - 13,689 Digits
 
 An interactive, artistic visualization of the first 13,689 digits of Pi (π), creating beautiful patterns through mathematical connections.
@@ -80,6 +87,7 @@ Each digit is mapped to a nature-inspired color:
 - `pi_13689_digits.txt` - Raw text file containing Pi digits
 - `pi_digits.js` - JavaScript file with Pi digits as a variable (if needed for other projects)
 - `README.md` - This documentation file
+- `LICENSE` - MIT License file
 
 ## Browser Compatibility
 
@@ -95,7 +103,7 @@ This visualization explores the hidden patterns within Pi's seemingly random dig
 
 ## Interesting Facts
 
-- The visualization includes the famous Feynman Point - six consecutive 9s starting at position 762
+- The visualization includes the famous Feynman point - six consecutive 9s starting at position 762
 - Each complete visualization contains 13,688 connecting lines
 - The pattern is unique to Pi - different constants would create entirely different patterns
 - Despite Pi's infinite and non-repeating nature, visual patterns emerge from the connections
@@ -117,6 +125,8 @@ This project is open for educational and artistic purposes. Feel free to modify 
 ## Credits
 
 Created as an artistic exploration of mathematical beauty, inspired by the infinite complexity and elegance of Pi.
+
+Inspired from the blog and artwork of [Martin Kryzwinski](https://mk.bcgsc.ca/pi/art/circular-art/#l1home)
 
 ---
 
