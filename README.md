@@ -1,4 +1,6 @@
 ## Is three a lot? Pi, no. e, Maybe.
+<img width="1323" height="852" alt="image" src="https://github.com/user-attachments/assets/9addaf33-c550-4102-86e1-7d771e35852d" />
+
 <img width="482" height="592" alt="image" src="https://github.com/user-attachments/assets/31f7acda-8d9f-4bcb-99a5-5c4c9a487744" />
 
 The flow of pi. 
